@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:09:27.315Z",
+  "generatedAt": "2026-11-30T18:08:03.979Z",
   "source": {
     "starredListUrl": "https://github.com/3tallah?tab=stars",
     "repoCount": 50
@@ -47,8 +47,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 2898,
-      "lastUpdated": "2026-11-30T12:02:37Z",
+      "stars": 2929,
+      "lastUpdated": "2026-11-30T18:07:21Z",
       "repoUrl": "https://github.com/pierridotite/mobile-agent-testers",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -74,8 +74,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 8770,
-      "lastUpdated": "2026-11-30T12:06:27Z",
+      "stars": 8789,
+      "lastUpdated": "2026-11-30T18:02:57Z",
       "repoUrl": "https://github.com/ranxianglei/billion-context",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -182,8 +182,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 4609,
-      "lastUpdated": "2026-11-30T07:17:56Z",
+      "stars": 4608,
+      "lastUpdated": "2026-11-30T12:58:05Z",
       "repoUrl": "https://github.com/HarnessRouter/harnessrouter",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -209,8 +209,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 6297,
-      "lastUpdated": "2026-11-30T11:04:45Z",
+      "stars": 6305,
+      "lastUpdated": "2026-11-30T18:07:24Z",
       "repoUrl": "https://github.com/sergebulaev/linkedin-skills",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -263,8 +263,8 @@
       "techStack": [
         "JavaScript"
       ],
-      "stars": 23817,
-      "lastUpdated": "2026-11-30T12:08:31Z",
+      "stars": 24105,
+      "lastUpdated": "2026-11-30T18:03:05Z",
       "repoUrl": "https://github.com/heydamir/unslop",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -290,8 +290,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 62052,
-      "lastUpdated": "2026-11-30T12:00:34Z",
+      "stars": 62146,
+      "lastUpdated": "2026-11-30T18:06:53Z",
       "repoUrl": "https://github.com/Gathin23/cleanyourtv",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -308,7 +308,7 @@
       "id": "fredfokan-web-crawler",
       "name": "web-crawler",
       "owner": "fredfokan",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/2349371?u=1f7a3c79cd5ec7dccef02cc158b90da3a1cbf5b5&v=4",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/2349371?u=83abe5cb6e1eaf255533b534405db2daec246984&v=4",
       "description": "A wireframe spider that crawls across any web page, grabbing and tearing off links. JS + CSS bookmarklet.",
       "aiSummary": "Pending AI enrichment. Replace this placeholder in the metadata pipeline.",
       "category": "Automation",
@@ -344,8 +344,8 @@
       "techStack": [
         "JavaScript"
       ],
-      "stars": 2679,
-      "lastUpdated": "2026-11-30T10:36:23Z",
+      "stars": 2680,
+      "lastUpdated": "2026-11-30T12:48:02Z",
       "repoUrl": "https://github.com/amElnagdy/delegate-skills",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -479,8 +479,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 3120,
-      "lastUpdated": "2026-11-29T22:25:08Z",
+      "stars": 3122,
+      "lastUpdated": "2026-11-30T16:34:41Z",
       "repoUrl": "https://github.com/microsoft/Ontology-Playground",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -506,8 +506,8 @@
       "techStack": [
         "HTML"
       ],
-      "stars": 75873,
-      "lastUpdated": "2026-11-30T12:07:15Z",
+      "stars": 76060,
+      "lastUpdated": "2026-11-30T18:05:50Z",
       "repoUrl": "https://github.com/cathrynlavery/diagram-design",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -614,8 +614,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 74556,
-      "lastUpdated": "2026-11-30T12:07:32Z",
+      "stars": 74682,
+      "lastUpdated": "2026-11-30T18:05:46Z",
       "repoUrl": "https://github.com/Alishahryar1/free-claude-code",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -641,8 +641,8 @@
       "techStack": [
         "CSS"
       ],
-      "stars": 63299,
-      "lastUpdated": "2026-11-30T12:07:26Z",
+      "stars": 63489,
+      "lastUpdated": "2026-11-30T18:06:37Z",
       "repoUrl": "https://github.com/Nutlope/hallmark",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -668,8 +668,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 29317,
-      "lastUpdated": "2026-11-30T11:54:43Z",
+      "stars": 29331,
+      "lastUpdated": "2026-11-30T18:05:46Z",
       "repoUrl": "https://github.com/every-app/open-seo",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -695,8 +695,8 @@
       "techStack": [
         "PowerShell"
       ],
-      "stars": 45487,
-      "lastUpdated": "2026-11-30T11:46:14Z",
+      "stars": 45503,
+      "lastUpdated": "2026-11-30T17:45:09Z",
       "repoUrl": "https://github.com/zhaoxuya520/reverse-skill",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -722,8 +722,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 91300,
-      "lastUpdated": "2026-11-30T12:08:14Z",
+      "stars": 91433,
+      "lastUpdated": "2026-11-30T18:05:10Z",
       "repoUrl": "https://github.com/cheaper-inference/OmniRoute",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -749,8 +749,8 @@
       "techStack": [
         "Unknown"
       ],
-      "stars": 242,
-      "lastUpdated": "2026-11-30T02:59:34Z",
+      "stars": 243,
+      "lastUpdated": "2026-11-30T17:17:14Z",
       "repoUrl": "https://github.com/SlideSpeak/presentation-design-prompts",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -830,8 +830,8 @@
       "techStack": [
         "Shell"
       ],
-      "stars": 330320,
-      "lastUpdated": "2026-11-30T12:09:08Z",
+      "stars": 330563,
+      "lastUpdated": "2026-11-30T18:07:59Z",
       "repoUrl": "https://github.com/obra/superpowers",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -911,8 +911,8 @@
       "techStack": [
         "Go"
       ],
-      "stars": 24775,
-      "lastUpdated": "2026-11-30T12:07:31Z",
+      "stars": 24787,
+      "lastUpdated": "2026-11-30T17:28:26Z",
       "repoUrl": "https://github.com/temporalio/temporal",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -939,7 +939,7 @@
         "Java"
       ],
       "stars": 32527,
-      "lastUpdated": "2026-11-30T10:32:53Z",
+      "lastUpdated": "2026-11-30T16:46:38Z",
       "repoUrl": "https://github.com/conductor-oss/conductor",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -993,7 +993,7 @@
         "TypeScript"
       ],
       "stars": 11855,
-      "lastUpdated": "2026-11-30T07:44:32Z",
+      "lastUpdated": "2026-11-30T17:57:21Z",
       "repoUrl": "https://github.com/cobusgreyling/loop-engineering",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1181,8 +1181,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 61690,
-      "lastUpdated": "2026-11-30T11:58:35Z",
+      "stars": 61704,
+      "lastUpdated": "2026-11-30T17:55:22Z",
       "repoUrl": "https://github.com/twentyhq/twenty",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1208,8 +1208,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 4457,
-      "lastUpdated": "2026-11-30T09:04:46Z",
+      "stars": 4456,
+      "lastUpdated": "2026-11-30T12:55:25Z",
       "repoUrl": "https://github.com/microsoft/AI-Engineering-Coach",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1235,8 +1235,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 10132,
-      "lastUpdated": "2026-11-30T12:02:57Z",
+      "stars": 10134,
+      "lastUpdated": "2026-11-30T15:05:17Z",
       "repoUrl": "https://github.com/anthropics/claude-for-legal",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1262,8 +1262,8 @@
       "techStack": [
         "JavaScript"
       ],
-      "stars": 63522,
-      "lastUpdated": "2026-11-30T11:59:32Z",
+      "stars": 63577,
+      "lastUpdated": "2026-11-30T18:03:17Z",
       "repoUrl": "https://github.com/coreyhaines31/marketingskills",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1290,7 +1290,7 @@
         "Python"
       ],
       "stars": 4835,
-      "lastUpdated": "2026-11-30T10:34:02Z",
+      "lastUpdated": "2026-11-30T16:55:14Z",
       "repoUrl": "https://github.com/charlie947/social-media-skills",
       "difficulty": "Intermediate",
       "featuredIn": [],
