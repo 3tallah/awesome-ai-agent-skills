@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:09:39.841Z",
+  "generatedAt": "2026-12-05T12:07:32.558Z",
   "source": {
     "starredListUrl": "https://github.com/3tallah?tab=stars",
     "repoCount": 50
@@ -35,6 +35,33 @@
   ],
   "repositories": [
     {
+      "id": "cloud-architekt-entraops",
+      "name": "EntraOps",
+      "owner": "Cloud-Architekt",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/47817884?u=05ff45a154b3aa1827f35a5bfb3923d047c1cf12&v=4",
+      "description": "Community project to classify, identify and protect your privileges based on Enterprise Access Model (EAM)",
+      "aiSummary": "Pending AI enrichment. Replace this placeholder in the metadata pipeline.",
+      "category": "Automation",
+      "tags": [],
+      "language": "PowerShell",
+      "techStack": [
+        "PowerShell"
+      ],
+      "stars": 349,
+      "lastUpdated": "2026-12-05T07:34:16Z",
+      "repoUrl": "https://github.com/Cloud-Architekt/EntraOps",
+      "difficulty": "Intermediate",
+      "featuredIn": [],
+      "scores": {
+        "overall": 50,
+        "learningValue": 50,
+        "productionReadiness": 50,
+        "innovation": 50
+      },
+      "hasAzure": false,
+      "frameworks": []
+    },
+    {
       "id": "pierridotite-mobile-agent-testers",
       "name": "mobile-agent-testers",
       "owner": "pierridotite",
@@ -47,8 +74,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 3532,
-      "lastUpdated": "2026-12-05T05:52:41Z",
+      "stars": 3564,
+      "lastUpdated": "2026-12-05T12:05:31Z",
       "repoUrl": "https://github.com/pierridotite/mobile-agent-testers",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -74,8 +101,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 9057,
-      "lastUpdated": "2026-12-05T05:49:36Z",
+      "stars": 9063,
+      "lastUpdated": "2026-12-05T12:06:05Z",
       "repoUrl": "https://github.com/ranxianglei/billion-context",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -182,8 +209,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 4641,
-      "lastUpdated": "2026-12-05T02:09:43Z",
+      "stars": 4643,
+      "lastUpdated": "2026-12-05T09:02:17Z",
       "repoUrl": "https://github.com/HarnessRouter/harnessrouter",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -209,8 +236,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 6420,
-      "lastUpdated": "2026-12-05T05:28:49Z",
+      "stars": 6423,
+      "lastUpdated": "2026-12-05T10:57:15Z",
       "repoUrl": "https://github.com/sergebulaev/linkedin-skills",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -237,7 +264,7 @@
         "Shell"
       ],
       "stars": 954,
-      "lastUpdated": "2026-12-05T03:45:24Z",
+      "lastUpdated": "2026-12-05T11:33:33Z",
       "repoUrl": "https://github.com/arnabbagxd/Brand-building-skills",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -263,8 +290,8 @@
       "techStack": [
         "JavaScript"
       ],
-      "stars": 26264,
-      "lastUpdated": "2026-12-05T06:03:46Z",
+      "stars": 26341,
+      "lastUpdated": "2026-12-05T12:02:00Z",
       "repoUrl": "https://github.com/heydamir/unslop",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -290,8 +317,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 63145,
-      "lastUpdated": "2026-12-05T06:08:15Z",
+      "stars": 63217,
+      "lastUpdated": "2026-12-05T12:05:24Z",
       "repoUrl": "https://github.com/Gathin23/cleanyourtv",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -344,8 +371,8 @@
       "techStack": [
         "JavaScript"
       ],
-      "stars": 2702,
-      "lastUpdated": "2026-12-05T02:41:33Z",
+      "stars": 2703,
+      "lastUpdated": "2026-12-05T10:23:53Z",
       "repoUrl": "https://github.com/amElnagdy/delegate-skills",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -479,8 +506,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 3139,
-      "lastUpdated": "2026-12-05T05:28:15Z",
+      "stars": 3142,
+      "lastUpdated": "2026-12-05T11:13:08Z",
       "repoUrl": "https://github.com/microsoft/Ontology-Playground",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -506,8 +533,8 @@
       "techStack": [
         "HTML"
       ],
-      "stars": 79268,
-      "lastUpdated": "2026-12-05T06:07:36Z",
+      "stars": 79368,
+      "lastUpdated": "2026-12-05T12:02:24Z",
       "repoUrl": "https://github.com/cathrynlavery/diagram-design",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -614,8 +641,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 76760,
-      "lastUpdated": "2026-12-05T06:02:44Z",
+      "stars": 76864,
+      "lastUpdated": "2026-12-05T12:06:55Z",
       "repoUrl": "https://github.com/Alishahryar1/free-claude-code",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -641,8 +668,8 @@
       "techStack": [
         "CSS"
       ],
-      "stars": 66970,
-      "lastUpdated": "2026-12-05T06:07:20Z",
+      "stars": 67096,
+      "lastUpdated": "2026-12-05T12:07:14Z",
       "repoUrl": "https://github.com/Nutlope/hallmark",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -668,8 +695,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 29668,
-      "lastUpdated": "2026-12-05T06:05:27Z",
+      "stars": 29685,
+      "lastUpdated": "2026-12-05T11:20:50Z",
       "repoUrl": "https://github.com/every-app/open-seo",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -695,8 +722,8 @@
       "techStack": [
         "PowerShell"
       ],
-      "stars": 45774,
-      "lastUpdated": "2026-12-05T05:55:55Z",
+      "stars": 45786,
+      "lastUpdated": "2026-12-05T11:28:41Z",
       "repoUrl": "https://github.com/zhaoxuya520/reverse-skill",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -722,8 +749,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 92288,
-      "lastUpdated": "2026-12-05T05:41:53Z",
+      "stars": 92323,
+      "lastUpdated": "2026-12-05T12:02:12Z",
       "repoUrl": "https://github.com/cheaper-inference/OmniRoute",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -776,8 +803,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 1623,
-      "lastUpdated": "2026-12-05T00:13:43Z",
+      "stars": 1622,
+      "lastUpdated": "2026-12-05T11:49:18Z",
       "repoUrl": "https://github.com/yigitkonur/cli-continues",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -830,8 +857,8 @@
       "techStack": [
         "Shell"
       ],
-      "stars": 332933,
-      "lastUpdated": "2026-12-05T06:05:28Z",
+      "stars": 333063,
+      "lastUpdated": "2026-12-05T11:58:49Z",
       "repoUrl": "https://github.com/obra/superpowers",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -911,8 +938,8 @@
       "techStack": [
         "Go"
       ],
-      "stars": 24884,
-      "lastUpdated": "2026-12-05T04:44:24Z",
+      "stars": 24891,
+      "lastUpdated": "2026-12-05T11:19:09Z",
       "repoUrl": "https://github.com/temporalio/temporal",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -938,8 +965,8 @@
       "techStack": [
         "Java"
       ],
-      "stars": 32530,
-      "lastUpdated": "2026-12-05T01:12:08Z",
+      "stars": 32533,
+      "lastUpdated": "2026-12-05T10:24:04Z",
       "repoUrl": "https://github.com/conductor-oss/conductor",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -992,8 +1019,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 11873,
-      "lastUpdated": "2026-12-04T21:27:34Z",
+      "stars": 11875,
+      "lastUpdated": "2026-12-05T10:56:22Z",
       "repoUrl": "https://github.com/cobusgreyling/loop-engineering",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1181,8 +1208,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 61898,
-      "lastUpdated": "2026-12-05T05:36:44Z",
+      "stars": 61905,
+      "lastUpdated": "2026-12-05T11:10:34Z",
       "repoUrl": "https://github.com/twentyhq/twenty",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1208,8 +1235,8 @@
       "techStack": [
         "TypeScript"
       ],
-      "stars": 4462,
-      "lastUpdated": "2026-12-05T00:06:07Z",
+      "stars": 4463,
+      "lastUpdated": "2026-12-05T06:38:49Z",
       "repoUrl": "https://github.com/microsoft/AI-Engineering-Coach",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1235,8 +1262,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 10173,
-      "lastUpdated": "2026-12-05T03:23:51Z",
+      "stars": 10174,
+      "lastUpdated": "2026-12-05T09:00:51Z",
       "repoUrl": "https://github.com/anthropics/claude-for-legal",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1262,8 +1289,8 @@
       "techStack": [
         "JavaScript"
       ],
-      "stars": 64406,
-      "lastUpdated": "2026-12-05T06:06:16Z",
+      "stars": 64465,
+      "lastUpdated": "2026-12-05T11:46:29Z",
       "repoUrl": "https://github.com/coreyhaines31/marketingskills",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1289,8 +1316,8 @@
       "techStack": [
         "Python"
       ],
-      "stars": 4867,
-      "lastUpdated": "2026-12-05T03:55:36Z",
+      "stars": 4868,
+      "lastUpdated": "2026-12-05T09:39:13Z",
       "repoUrl": "https://github.com/charlie947/social-media-skills",
       "difficulty": "Intermediate",
       "featuredIn": [],
@@ -1346,33 +1373,6 @@
       "stars": 250,
       "lastUpdated": "2026-11-22T00:19:36Z",
       "repoUrl": "https://github.com/microsoft/community-content",
-      "difficulty": "Intermediate",
-      "featuredIn": [],
-      "scores": {
-        "overall": 50,
-        "learningValue": 50,
-        "productionReadiness": 50,
-        "innovation": 50
-      },
-      "hasAzure": false,
-      "frameworks": []
-    },
-    {
-      "id": "microsoft-build-cli",
-      "name": "Build-CLI",
-      "owner": "microsoft",
-      "ownerAvatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-      "description": "Experience Microsoft Build, directly from your terminal, with GitHub Copilot CLI and the Microsoft Build CLI.",
-      "aiSummary": "Pending AI enrichment. Replace this placeholder in the metadata pipeline.",
-      "category": "Automation",
-      "tags": [],
-      "language": "TypeScript",
-      "techStack": [
-        "TypeScript"
-      ],
-      "stars": 298,
-      "lastUpdated": "2026-12-04T21:52:31Z",
-      "repoUrl": "https://github.com/microsoft/Build-CLI",
       "difficulty": "Intermediate",
       "featuredIn": [],
       "scores": {
